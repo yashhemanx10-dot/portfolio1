@@ -12,3 +12,15 @@ Classes that represent concepts of the hotel booking domain (not controllers, re
 |Payment| Payment | C:\\reference app\vibe-coded booking app\src\main\java\com\stayhub\domain\Payment |
 |CancellationPolicy| CancellationPolicy (GuestCancellationPolicy,OwnerCancellationPolicy) | C:\\reference app\vibe-coded booking app\src\main\java\com\stayhub\domain\CancellationPolicy|
 )
+
+(## 2. Behaviour or only data?
+
+| Class | Behaviour or data only? | Evidence (methods in the class) | Where its logic lives instead |
+|---|---|---|---|---|
+| User | Data| Getters, Setters ||
+| Booking | Data | Getters, Setters, Boolean methods ||
+| Hotel | Data | Getters, setters, Boolean methods ||
+| Room | Data | Getters, setters, Boolean methods ||
+| Room Kind | Behaviour | Enum ||
+| Payment | Data | Getters, Setters ||
+| Cancellation Policy | Behaviour | Getter ||)
