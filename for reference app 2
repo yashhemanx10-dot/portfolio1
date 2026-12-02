@@ -1,4 +1,4 @@
-## 1. Domain classes
+(## 1. Domain classes
 
 Classes that represent concepts of the hotel booking domain (not controllers, repositories, DTOs or configuration).
 
@@ -11,3 +11,4 @@ Classes that represent concepts of the hotel booking domain (not controllers, re
 |RoomKind| Room Type | C:\\reference app\vibe-coded booking app\src\main\java\com\stayhub\domain\RoomKind |
 |Payment| Payment | C:\\reference app\vibe-coded booking app\src\main\java\com\stayhub\domain\Payment |
 |CancellationPolicy| CancellationPolicy (GuestCancellationPolicy,OwnerCancellationPolicy) | C:\\reference app\vibe-coded booking app\src\main\java\com\stayhub\domain\CancellationPolicy|
+)
